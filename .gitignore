@@ -1,0 +1,31 @@
+﻿[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.plastic/
+.vs/
+.vscode/
+.idea/
+
+*.csproj
+*.sln
+*.dll
+*.exe
+*.zip
+*.pdb
+*.log
+*.user
+*.env
+.env*
+*.pfx
+*.pem
+*.key
+
+/Assets/Jovial Games/
+/Assets/ThirdParty/
+/Assets/TextMesh Pro/
+/Assets/_Recovery/
+/Assets/SkyDash/Resources/
